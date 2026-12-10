@@ -9,3 +9,15 @@ body {
       font-family: system-ui, sans-serif;
 }
 
+.welcome-globe {
+  width: min(100%, 340px);
+  aspect-ratio: 1;
+  margin-inline: auto;
+  border-radius: 50%;
+  background-color: #b5c9bc;
+  background-image:
+    radial-gradient(circle at 32% 26%, rgb(255 255 240 / 45%), transparent 58%),
+    url("./world-map.png");
+  background-size: 100% 100%, 200% 100%;
+  background-repeat: no-repeat, repeat-x;
+}
