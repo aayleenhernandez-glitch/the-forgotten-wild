@@ -7,9 +7,18 @@
 </head>
 <body>
 
-	<h1>Website Template</h1>
-	<p>Fork and use this template repo (a.k.a. "boilerplate") for any web project</p>
+	<h1>Spin the globe</h1>
+	<p>Drag the globe to explore different locations!</p>
 	<img src="assets/img/cat.jpg" alt="">
+
+	<svg id="globe" viewBox="0 0 500 500" aria-hidden="true"></svg>
+
+  <div id="animals" role="group" aria-label="Choose an animal"></div>
+
+  <article id="note" aria-live="polite">
+    <h2 id="animal-name">Choose an animal</h2>
+    <p id="animal-story">Notes on the selected animal will appear here. hopefully</p>
+  </article>
 
 	<script src="./assets/js/main.js"></script>
 </body>
