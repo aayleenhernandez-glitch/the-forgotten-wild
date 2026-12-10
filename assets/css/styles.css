@@ -20,4 +20,21 @@ body {
     url("./world-map.png");
   background-size: 100% 100%, 200% 100%;
   background-repeat: no-repeat, repeat-x;
+
+  box-shadow:
+    inset -28px -22px 45px rgb(34 61 47 / 35%),
+    0 16px 30px rgb(46 57 41 / 18%);
+
+  animation: welcome-globe-spin 35s linear infinite;
+}
+
+@keyframes welcome-globe-spin {
+  from { background-position: center, 0% center; }
+  to   { background-position: center, 200% center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .welcome-globe {
+    animation: none;
+  }
 }
