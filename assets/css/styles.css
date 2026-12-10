@@ -1,5 +1,11 @@
 /* styles.css */
 
-* {
-	font-family: Arial;
+body {
+	max-width: 600px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      background: #faf4e6;
+      color: #292e21;
+      font-family: system-ui, sans-serif;
 }
+
