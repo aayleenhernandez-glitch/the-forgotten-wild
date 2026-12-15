@@ -84,5 +84,38 @@ body {
     radial-gradient(ellipse 12% 60% at 5% 65%, var(--cloud) 98%, transparent 100%),
     radial-gradient(ellipse 12% 50% at 18% 75%, var(--cloud) 98%, transparent 100%),
     radial-gradient(ellipse 10% 45% at 31% 85%, var(--cloud) 98%, transparent 100%),
-    
+    radial-gradient(ellipse 13% 45% at 43% 95%, var(--cloud) 98%, transparent 100%),
+    radial-gradient(ellipse 11% 40% at 55% 95%, var(--cloud) 98%, transparent 100%),
+    radial-gradient(ellipse 12% 55% at 68% 85%, var(--cloud) 98%, transparent 100%),
+    radial-gradient(ellipse 10% 60% at 81% 70%, var(--cloud) 98%, transparent 100%),
+    radial-gradient(ellipse 13% 65% at 95% 65%, var(--cloud) 98%, transparent 100%);
+
+    linear-gradient(transparent 75%, var(--cloud) 75%);
+}
+
+.cloud-back {
+  --cloud: #fff9ef;
+  bottom: 0;
+  z-index: 1;
+  animation: drift 25s ease-in-out infinite alternate;
+}
+
+.cloud-middle {
+  --cloud: #bce6e8;
+  bottom: -15%;
+  z-index: 2;
+  animation: drift 20s ease-in-out infinate alternate-reverse;
+}
+
+.cloud-front {
+  --cloud: #409da4;
+  bottom: -30%;
+  z-index: 3;
+  animation: drift 15s ease-in-out infinite alternate;
+}
+
+.cloud-bottom {
+  --cloud: #004656;
+  bottom: -42%;
+  z-index: 4;
 }
