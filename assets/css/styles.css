@@ -33,3 +33,56 @@ body {
   margin: 0;
   line-height: 1;
 }
+
+/*Question mark?*/
+.landing-text p {
+  font-family: Aral, sans-serif;
+  font-size: 24px;
+  color: #34583b;
+  max-width: 500px;
+  margin: 30px auto;
+  line-height: 1.5;
+}
+
+/* Aniamtion on tittle */
+.landing-text h1 {
+  animation: float 5s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* Cloud divider */
+.clouds {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 32vh;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.clouds-layer {
+  position: absolute;
+  bottom: 0;
+  left: -10%;
+  width: 120%;
+  height: 100%;
+
+  background:
+    radial-gradient(ellipse 12% 60% at 5% 65%, var(--cloud) 98%, transparent 100%),
+    radial-gradient(ellipse 12% 50% at 18% 75%, var(--cloud) 98%, transparent 100%),
+    radial-gradient(ellipse 10% 45% at 31% 85%, var(--cloud) 98%, transparent 100%),
+    
+}
