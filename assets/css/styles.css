@@ -73,7 +73,7 @@ body {
   z-index: 2;
 }
 
-.clouds-layer {
+.cloud-layer {
   position: absolute;
   bottom: 0;
   left: -10%;
@@ -118,4 +118,27 @@ body {
   --cloud: #004656;
   bottom: -42%;
   z-index: 4;
+}
+
+@keyframes drift {
+  from {
+    transform: translateX(-4%);
+  }
+  to {
+    transform: translateX(4%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cloud-layer {
+    animation: none;
+  }
+}
+
+#explore {
+  background-color: #004656;
+  color: #fff9ef;
+  min-height: 100vh;
+  text-align: center;
+  padding-top: 80px;
 }
