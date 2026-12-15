@@ -7,7 +7,9 @@ body {
 
 /* welcome landing etc */
 .landing {
-  background-color: #bce5f5;
+  background: radial-gradient(
+    ellipse at 50% 65%, #fffaf0 10%, #f9f9f3 35%, #e5f4f3 60%, #c8ebed 100%
+  );
   min-height: 100vh;
   width: 100%;
   display: flex;
@@ -26,7 +28,7 @@ body {
 }
 
 .landing-text h1 {
-  font-family: Georgia, serif;
+  font-family: "Italiana", serif;
   font-size: clamp(55px, 9vw, 135px);
   font-weight: bold;
   color: #34583b;
@@ -34,9 +36,26 @@ body {
   line-height: 1;
 }
 
+.tittle-top {
+  display: block;
+  font-size: clamp(32px, 7vw, 110px);
+  color: #07354a;
+  letter-spacing: -2px;
+}
+
+.tittle-bottom {
+  display: block;
+  font-size: clamp(75px, 15vw, 220px);
+  letter-spacing: -3px;
+  background: linear-gradient( to bottom, #062d42 15%, #005565 60%, #13a5a5 100%);
+  baackground-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
 /*Question mark?*/
 .landing-text p {
-  font-family: Arial, sans-serif;
+  font-family: "Cormorant Garamond", serif;
   font-size: 24px;
   color: #34583b;
   max-width: 500px;
