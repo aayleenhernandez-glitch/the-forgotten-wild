@@ -1,40 +1,18 @@
 /* styles.css */
 
 body {
-	max-width: 600px;
-      margin: 2rem auto;
-      padding: 0 1rem;
-      background: #faf4e6;
-      color: #292e21;
-      font-family: system-ui, sans-serif;
+      margin: 0;
+      padding: 0;
 }
 
-.welcome-globe {
-  width: min(100%, 340px);
-  aspect-ratio: 1;
-  margin-inline: auto;
-  border-radius: 50%;
-  background-color: #b5c9bc;
-  background-image:
-    radial-gradient(circle at 32% 26%, rgb(255 255 240 / 45%), transparent 58%),
-    url("./world-map.png");
-  background-size: 100% 100%, 200% 100%;
-  background-repeat: no-repeat, repeat-x;
-
-  box-shadow:
-    inset -28px -22px 45px rgb(34 61 47 / 35%),
-    0 16px 30px rgb(46 57 41 / 18%);
-
-  animation: welcome-globe-spin 35s linear infinite;
-}
-
-@keyframes welcome-globe-spin {
-  from { background-position: center, 0% center; }
-  to   { background-position: center, 200% center; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .welcome-globe {
-    animation: none;
-  }
+/* welcome landing etc */
+.landing {
+  background-color: #bce5f5;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
 }

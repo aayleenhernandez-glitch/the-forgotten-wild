@@ -15,7 +15,13 @@
 			<a href="#explore" class="scroll-down"> 
 				Scroll to Explore ↓
 			</a>
-		</div> 
+		</div>
+		<div class="clouds" aria-hidden="true">
+			<div class="cloud-layer back"></div>
+			<div class="cloud-layer middle"></div>
+			<div class="cloud-layer front"></div>
+			<div class="cloud-layer bottom"></div>
+		</div>
 	</section> 
 
 <!-- Now interactive globe goes here, hopefully-->
@@ -23,6 +29,8 @@
 <section id="explore">
 	<h2>Spin the Globe</h2>
 	<p>Drag the globe to explore different locations!</p>
+	<svg id="globe"></svg>
+	<div id="animals"></div>
 </section>
   <script src="./assets/js/main.js"></script>
 
