@@ -16,3 +16,20 @@ body {
   position: relative;
   overflow: hidden;
 }
+
+/* Tittle */
+.landing-text {
+  text-align: center;
+  position: relative;
+  z-index: 3;
+  padding: 20px;
+}
+
+.landing-text h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(55px, 9vw, 135px);
+  font-weight: bold;
+  color: #34583b
+  margin: 0;
+  line-height: 1;
+}
