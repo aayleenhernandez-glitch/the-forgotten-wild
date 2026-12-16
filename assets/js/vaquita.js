@@ -75,7 +75,16 @@ function somethingNew() {
     button1.onclick = firstDecision;
 }
 
-
+function firstDecision() {
+    chapter.textContent = "A Difficult Choice";
+    text.textContent =
+        "You are operating a fishing boat. Your family depends on today's catch, but vaquitas have been spotted nearby.";
+    button1.textContent = "Lower the fishing net";
+    button1.onclick = lowerNet;
+    button2.hidden = false;
+    button2.textContent = "Leave the area";
+    button2.onclick = leaveArea;
+}
 
 //scene 3
 

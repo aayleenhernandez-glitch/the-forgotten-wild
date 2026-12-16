@@ -512,28 +512,20 @@ body {
 }
 
 /* Fishing net */
-
 #net {
     position: absolute;
-
     top: 0;
-    left: 0;
-
+    left: 63%;
     width: 25%;
-    height: 50%;
-
+    height: 40%;
     transform: translateY(-110%);
-
     transition: transform 2s ease-in-out;
-
     pointer-events: none;
-
     z-index: 7;
 }
 
 
 /* Lower the net */
-
 #net.lower {
     transform: translateY(0);
 }
