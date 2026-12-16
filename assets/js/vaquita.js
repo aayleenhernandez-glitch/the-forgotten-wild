@@ -300,6 +300,41 @@ function fourthClick() {
     setTimeout(fourthAnswer, 1000);
 }
 
+function fourthAnswer() {
+    baby.classList.remove("glow");
+    if (mother.style.opacity !="0") {
+        mother.classList.add("glow");
+    } 
+    if (sister.style.opacity !="0") {
+        sister.classList.add("glow");
+    }
+    if (brother.style.opacity !="0") {
+        brother.classList.add("glow");
+    }
+    if (losses == 3) {
+        text.textContent = "...";
+    } else if (mother.style.opacity == "0") {
+        text.textContent = 
+            "I hear someone, but it doesn't sound like Mama.";
+    } else {
+         text.textContent =
+            "There you are, Mama!";
+    }
+    setTimeout(fourthStopGlow, 2000);
+}
 
+function fourthStopGlow() {
+    mother.classList.remove("glow");
+    sister.classList.remove("glow");
+    brother.classList.remove("glow");
+    button1.hidden = false;
+    if (losses == 3) {
+        button1.textContent = "Send Another Click";
+        button1.onclick = lastClick;
+    } else {
+        button1.textContent = "Continue";
+        button1,onclick = ending;
+    }
+}
 
 //scene 5
