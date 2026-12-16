@@ -86,6 +86,7 @@ function firstDecision() {
     button2.onclick = leaveArea;
 }
 
+//Scene 2 Choice Lower net
 function lowerNet() {
     button1.hidden = true;
     button2.hidden = true;
@@ -93,6 +94,18 @@ function lowerNet() {
     losses = losses + 1;
     setTimeout(catchSister, 2000);
 }
+function catchSister() {
+    sister.style.opacity = "0";
+    setTimeout(raiseNet, 2000);
+}
+function raiseNet() {
+    net.classList.remove("lower");
+    setTimeout(leaveArea, 2000);
+}
+
+//Scne 2 choice leave area
+
+
 //scene 3
 
 
