@@ -63,3 +63,38 @@ body {
   z-index: 3;
 }
 
+/*seaweed shapes*/
+.seaweed {
+  position: absolute;
+  bottom: 4%;
+  width: 130px;
+  height: 300px;
+  z-index: 4;
+}
+
+.seaweed-left {
+  left: 4%;
+}
+
+.seaweed-right {
+  right: 4%;
+  transform: scaleX(-1);
+}
+
+.seaweed span {
+  position: absolute;
+  bottom: 0;
+  left: 40%;
+  width: 32px;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    #8ce5cf,
+    #159d99,
+    #064463
+  );
+  border-radius: 100% 0 100% 0;
+  transform-origin: bottom center;
+  animation: sway 5s ease-in-out infinite alternate;
+}
+
