@@ -98,3 +98,12 @@ body {
   animation: sway 5s ease-in-out infinite alternate;
 }
 
+/*moving seaweed*/
+@keyframes sway {
+  from {
+    transform: skewX(-4deg);
+  }
+  to {
+    transform: skewX(5deg);
+  }
+}
