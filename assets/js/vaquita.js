@@ -165,6 +165,7 @@ function secondDecision() {
     boat.style.left = "45%";
     button1.textContent = "Continue using gillnets";
     button1.onclick = useGillnets;
+    button2.hidden = false;
     button2.textContent = "Invest in safer equipment";
     button2.onclick = saferEquipment;
 }
@@ -210,6 +211,9 @@ function thirdAnswer() {
     if (sister.style.opacity !="0") {
         sister.classList.add("glow");
     }
+    if (brother.style.opacity !="0") {
+        brother.classList.add("glow");
+    }
     if (losses == 2) {
         text.textContent = 
             "Mama? Are they still playing?";
@@ -223,7 +227,20 @@ function thirdAnswer() {
     setTimeout(thirdStopGlow, 2000);
 }
 
+function thirdStopGlow() {
+    mother.classList.remove("glow");
+    sister.classList.remove("glow");
+    brother.classList.remove("glow");
+    button1.hidden = false;
+    button1.textContent = "Continue";
+    button1.onclick = stayClose;
+}
+
+
 //scene 4
+function stayClose() {
+    chapter
+}
 
 
 //scene 5
