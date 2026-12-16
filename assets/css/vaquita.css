@@ -179,7 +179,7 @@ body {
 
 .bubbles span {
   position:absolute;
-  bottom: -30;
+  bottom: -30px;
   width: 15px;
   height: 15px;
   border: 1px solid #ffffff80;
