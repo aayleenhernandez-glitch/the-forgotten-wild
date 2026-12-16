@@ -85,7 +85,7 @@ const animals = [
         location: "Gulf of california, Mexico",
         coordinates: [-114.7, 31],
         description: "The vaquita is a small marine mammal found only in Mexico's northern Gulf of California. Illegal fishing nets trap vaquitas underwater, preventing them from reaching the surface to breathe. Protecting their habitat and supporting sustainable fishing practices can help prevent their extinction.",
-        link: "https://www.worldwildlife.org/species/vaquita"
+        link: "./vaquita.html"
     },
     {
         name: "Black Rhino",
@@ -94,7 +94,7 @@ const animals = [
         location: "Namibia, Africa",
         coordinates: [14, -20],
         description: "Black rhinos are threatened by illegal poaching for their horns and the destruction of their natural habitats. Human demand for wildlife products continues to endanger their survival. Supporting wildlife conservation and anti-poaching programs can help protect them.",
-        link: "https://www.worldwildlife.org/species/black-rhino"
+        link: "./black rhino.html"
     },
     {
         name: "Sumatran Tiger",
@@ -103,7 +103,7 @@ const animals = [
         location: "Sumatra, Indonesia",
         coordinates: [101, -1],
         description: "The Sumatran tiger lives in the forests of Indonesia. Deforestation, agricultural expansion and illegal hunting have reduced its natural habitat. Supporting responsible agricultural practices and forest conservation can help protect the remaining population.",
-        link: "https://www.worldwildlife.org/species/sunda-tiger"
+        link: "./sumatran tiger.html"
     }
 ];
 
@@ -160,9 +160,16 @@ pins.on("click", function(event, d) {
     .textContent = "Critically Endangered";
     document.getElementById("animal-description")
     .textContent = d.description;
-    const button = document.getElementById("help-button");
+const button = document.getElementById("help-button");
     button.href = d.link;
     button.hidden = false;
+if (d.name === "Vaquita") {
+    button.textContent = "Experience My Story";
+    button.target = "_self";
+} else {
+    button.textContent = "How to Help";
+    button.target = "_blank";
+}
     document.getElementById("animal-info")
     .scrollIntoView({
         behavior: "smooth",
