@@ -157,11 +157,13 @@ body {
 /* Explore section */
 
 #explore {
-  background-color: #004656;
-  color: #fff9ef;
+  position: relative;
+  overflow: hidden;
   min-height: 100vh;
+  background: radial-gradient(ellipse at center, #08747a 0%, #005763 45%, #004656 80% );
+  color: #fff9ef;
   text-align: center;
-  padding-top: 80px;
+  padding:60px 0 100px;
 }
 
 .scroll-down {
@@ -194,4 +196,35 @@ body {
 .cloud-bottom {
   --cloud: #004656;
   filter: drop-shadow(0 -10px 20px #006b76);
+}
+
+/* globe wording */
+.globe-heading {
+  position: relative;
+  z-index: 3;
+  padding: 0 20px;
+}
+
+.globe-heading h2 {
+  font-family: "Italiana", serif;
+  font-size: clamp(45px, 8vw, 110px);
+  font-weight: 400;
+  color: #fff9ef;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.globe-heading p {
+  font-family: "Carmorant Garamond", serif;
+  font-size: clamp(18px, 2vw, 25px);
+  letter-spacing: 3px;
+  color: #fff9ef;
+  margin-top: 15px;
+}
+
+.globe-container {
+  position: relative;
+  width: min(75vw, 650px);
+  aspect-ratio: 1/1;
+  margin 40px auto 0;
 }

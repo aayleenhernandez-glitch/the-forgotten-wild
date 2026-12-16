@@ -35,10 +35,19 @@ rel="stylesheet">
 <!-- Now interactive globe goes here, hopefully-->
 	
 <section id="explore">
-	<h2>Spin the Globe</h2>
-	<p>Drag the globe to explore different locations!</p>
-	<svg id="globe"></svg>
-	<div id="animals"></div>
+	<div class="globe-heading">
+		<h2>Explore the Earth</h2>
+		<p>Drag to rotate the globe and explore different locations!</p>
+	</div>
+	
+	<div class="globe-container">
+		<div class="orbit orbit1"></div>
+		<div class="orbit orbit2"></div>
+		<svg id="globe" viewBox="0 0 600" aria-label="Interactive world globe"></svg>
+	</div>
+
+
+	
 </section>
 
   <script src="./assets/js/main.js"></script>
