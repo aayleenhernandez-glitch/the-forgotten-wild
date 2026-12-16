@@ -107,3 +107,33 @@ body {
     transform: skewX(5deg);
   }
 }
+
+/*need more seaweed*/
+.seaweed span:nth-child(1) {
+  height: 65%;
+  rotate: -35deg;
+}
+
+.seaweed span:nth-child(2) {
+  height: 95%;
+  rotate: -15deg;
+  animation-delay: -2s;
+}
+
+.seaweed span:nth-child(3) {
+  height: 80%;
+  rotate: 5deg; 
+  animation-delay: -3s;
+}
+
+.seaweed span:nth-child(4) {
+  height: 100%;
+  rotate: 22deg;
+  animation-delay: -1s;
+}
+
+.seaweed span:nth-child(5) {
+  height: 60%;
+  rotate: 40deg;
+  animation-delay: -4s;
+}
