@@ -154,10 +154,44 @@ body {
   }
 }
 
+/* Explore section */
+
 #explore {
   background-color: #004656;
   color: #fff9ef;
   min-height: 100vh;
   text-align: center;
   padding-top: 80px;
+}
+
+.scroll-down {
+  content: "↓";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%);
+  color: #bd9859;
+  font-size: 35px;
+  font-style: normal;
+}
+
+/* Missing shading */
+.cloud-back {
+  --cloud: #fffaf2;
+  filter: drop-shadow(0 -8px 15px #ffffff90);
+}
+
+.cloud.middle {
+  --cloud: #bde7e8;
+  filter: drop-shadow(0 -5px 12px #ffffff80);
+}
+
+.cloud-front {
+  --cloud: #34999f;
+  filter: drop-shadow(0 -8px 18px #72c7c9);
+}
+
+.cloud-bottom {
+  --cloud: #004656;
+  filter: drop-shadow(0 -10px 20px #006b76);
 }
