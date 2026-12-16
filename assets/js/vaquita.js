@@ -86,6 +86,13 @@ function firstDecision() {
     button2.onclick = leaveArea;
 }
 
+function lowerNet() {
+    button1.hidden = true;
+    button2.hidden = true;
+    net.classList.add("lower");
+    losses = losses + 1;
+    setTimeout(catchSister, 2000);
+}
 //scene 3
 
 
