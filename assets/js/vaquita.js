@@ -151,7 +151,32 @@ function littleQuieter() {
         "My brother and I used to race whenever Mama called us. I think he knows where my sister is hiding.";
     darkness.style.opacity = "0.2";
     document.querySelector(".school1").style.opacity = "0";
+    button1.hidden = false;
+    button1.textContent = "Continue";
+    button1.onclick = secondDecision;
+    button2.hidden = true;
+}
+
+//choiceses scene 3
+function secondDecision() {
+    chapter.textContent = "Another Choice";
+    text.textContent = 
+        "You have been offered alternative fishing equipment that reduces the risk of trapping vaquitas. However, switching equipment will cost you money.";
+    boat.style.left = "45%";
+    button1.textContent = "Continue using gillnets";
+    button1.onclick = useGillnets;
+    button2.textContent = "Invest in safer equipment";
+    button2.onclick = saferEquipment;
+}
+
+function useGillnets() {
     button1.hidden = true;
+    button2.hidden = true;
+    net.style.left = "48%";
+    net.style.height = "65%";
+    net.classList.add("lower");
+    losses = losses + 1;
+    setTimeout(catchBrother, 2000);
 }
 
 //scene 4
