@@ -1,0 +1,28 @@
+/* vaquita.css */
+
+body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+}
+
+/*ocean*/
+.ocean {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background: linear-gradient(
+      to bottom,
+      #bdecea 0%,
+      #72d5d0 15%,
+      #32a9b4 35%,
+      #087b91 55%,
+      #07536e 75%,
+      #062e49 100%
+  );
+}
+
+/*plants*/
+
+
