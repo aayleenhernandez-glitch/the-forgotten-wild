@@ -565,27 +565,12 @@ body {
 }
 
 /* Communication glow */
-.ripple {
-    position: absolute;
-    width: 40px;
-    height: 40px;
-    border: 2px solid #fff9ef;
-    border-radius: 50%;
-    box-shadow: 0 0 15px #bdecea;
-    pointer-events: none;
-    z-index: 9;
-    animation: rippleEffect 1.5s ease-out forwards;
+.vaquita-pod img {
+    transition: opacity 2s ease, filter 0.5s ease;
 }
-
-@keyframes rippleEffect {
-    0% {
-        transform: translate(-50%, -50%) scale(0.5);
-        opacity: 1;
-    }
-    100% {
-        transform: translate(-50%, -50%) scale(4);
-        opacity: 0;
-    }
+.glow {
+    filter: drop-shadow(0 0 15px #ffffff)
+            drop-shadow(0 0 25px #bdecea);
 }
 
 /* Environmental darkness */
