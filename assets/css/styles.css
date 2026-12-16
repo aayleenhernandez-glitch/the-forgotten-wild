@@ -306,3 +306,36 @@ body {
   color: #08747a;
   margin: 10x 0;
 }
+
+/* Animal description */
+
+#animal-info #animal-description {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 23px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #07354a;
+    margin: 20px 0;
+}
+
+/* How to Help button */
+
+#animal-info #help-button {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 22px;
+    font-style: italic;
+
+    background-color: #004656;
+    color: #fff9ef;
+
+    padding: 10px 35px;
+    border-radius: 50px;
+    border: 1px solid #bd9859;
+
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+#animal-info #help-button:hover {
+    background-color: #08747a;
+}
