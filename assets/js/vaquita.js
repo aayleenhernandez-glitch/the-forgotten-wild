@@ -145,7 +145,14 @@ function secondStopGlow() {
 }
 
 //scene 3
-
+function littleQuieter() {
+    chapter.textContent = "A Little Quieter";
+    text.textContent =
+        "My brother and I used to race whenever Mama called us. I think he knows where my sister is hiding.";
+    darkness.style.opacity = "0.2";
+    document.querySelector(".school1").style.opacity = "0";
+    button1.hidden = true;
+}
 
 //scene 4
 
