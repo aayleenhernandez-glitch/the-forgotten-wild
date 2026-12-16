@@ -104,6 +104,23 @@ function raiseNet() {
 }
 
 //Scne 2 choice leave area
+function leaveArea() {
+    boat.style.left = "110%";
+    chapter.textContent = "Something New";
+    text.textContent =
+        "I wonder where everyone is hiding.";
+    button1.hidden = false;
+    button1.textContent = "Send a Click";
+    button1.onclick = secondClick;
+    button2.hidden = true;
+}
+function secondClick() {
+    baby.classList.add("glow");
+    button1.hidden = true;
+    setTimeout(secondAnswer, 1000);
+}
+
+//family
 
 
 //scene 3
