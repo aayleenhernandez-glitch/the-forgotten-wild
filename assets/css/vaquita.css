@@ -298,3 +298,65 @@ body {
     transform: translate(-100px, -5px) scaleX(-1);
   }
 }
+
+/*vaquita family*/
+.vaquita-pod {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+}
+
+.vaquita-pod img {
+  position: absolute;
+  height: auto;
+  transition: opacity 3s ease;
+  animation: swimming 5s ease-in-out infinite;
+}
+
+.v1 {
+  width: 33%;
+  top: 32%;
+  left: 22%;
+}
+
+.v2 {
+  width: 24%;
+  top: 14%;
+  left: 60%;
+}
+
+.v3 {
+  width: 25%;
+  top: 55%;
+  left: 48%;
+}
+
+.v4 {
+  width: 17%;
+  top: 60%;
+  left: 27%;
+}
+
+/* swimming vaquita*/
+@keyframes swimming {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.vaquita-pod .v2 {
+  animation-delay: -3s;
+}
+
+.vaquita-pod .v3 {
+  animation-delay: -1s;
+}
+
+.vaquita-pod .v4 {
+  animation-delay: -4s;
+}
+
