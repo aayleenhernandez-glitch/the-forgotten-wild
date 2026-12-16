@@ -244,3 +244,65 @@ body {
 #globe:active {
   cursor: grabbing;
 }
+
+/* animal pins */
+#globe {
+  overflow: visible;
+}
+
+.animal-pin {
+  cursor: pointer;
+}
+
+.pin-shape {
+  fill: #fff9ef;
+  stroke: #bd9859;
+  stroke-width: 1.5;
+  filter: drop-shadow( 0 4px 6px rgba(0, 40, 50, 0.4));
+  transition: 0.3s ease;
+}
+
+.animap-pin:hover .pin-shape,
+.animal-pin:focus .pin-shape {
+  fill: #ffe7ae;
+  filter: drop-shadow( 0 0 12px #eacb83);
+}
+
+/* location */ 
+.pin-dot {
+  fill: #dfb666;
+  stroke: #fff9ef;
+  stroke-width: 1;
+}
+
+/* Anim Info Card*/
+#animal-info {
+  position: relative;
+  max-width: 550px;
+  margin: 50px auto;
+  padding: 35px; 
+  background-color: #fff9ef;
+  border: 2px solid #bd9859;
+  border-radius: 30px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* names */
+#animal-name {
+  font-family: "Italiana", serif;
+  font-size: 45px;
+  font-weight: 400;
+  color: #004556;
+  margin: 0;
+}
+
+/* the locations */
+#animal-location {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #08747a;
+  margin: 10x 0;
+}

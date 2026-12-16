@@ -61,6 +61,7 @@ land.selectAll("path")
 function updateGlobe() {
     land.selectAll("path")
         .attr("d", path);
+        updateAnimals();
 }
 
 svg.call(
@@ -75,3 +76,70 @@ svg.call(
         })
 );
 
+// animal info
+const animals = [
+    {
+        name: "Vaquita",
+        location: "Gulf of california, Mexico",
+        coordinates: [-114.7, 31],
+        description: "The vaquita is a small marine mammal found only in Mexico's northern Gulf of California. Illegal fishing nets trap vaquitas underwater, preventing them from reaching the surface to breathe. Protecting their habitat and supporting sustainable fishing practices can help prevent their extinction.",
+        link: "https://www.worldwildlife.org/species/vaquita"
+    },
+    {
+        name: "Black Rhino",
+        location: "Namibia, Africa",
+        coordinates: [14, -20],
+        description: "Black rhinos are threatened by illegal poaching for their horns and the destruction of their natural habitats. Human demand for wildlife products continues to endanger their survival. Supporting wildlife conservation and anti-poaching programs can help protect them.",
+        link: "https://www.worldwildlife.org/species/black-rhino"
+    },
+    {
+        name: "Sumatran Tiger",
+        location: "Sumatra, Indonesia",
+        coordinates: [101, -1],
+        description: "The Sumatran tiger lives in the forests of Indonesia. Deforestation, agricultural expansion and illegal hunting have reduced its natural habitat. Supporting responsible agricultural practices and forest conservation can help protect the remaining population.",
+        link: "https://www.worldwildlife.org/species/sunda-tiger"
+    }
+];
+
+// animal pins
+const pins = svg.append("g")
+    .selectAll("g")
+    .data(animals)
+    .join("g")
+    .attr("class", "animal-pin")
+    .attr("role", "button")
+    .attr("tabindex", 0)
+    .attr("aria-label", d => d.name);
+
+// shape of pins
+pins.append("path")
+    .attr("class", "pin-shape")
+    .attr("d", "M 0 0 " + "C -5 -12 -30 -32 -30 -52 " + "A 30 30 0 1 1 30 -52 " + "C 30 -32 5 -12 0 0 Z");
+
+pins.append("circle")
+    .attr("class", "pin-dot")
+    .attr("cx", 0)
+    .attr("cy", 0)
+    .attr("r", 4);
+
+// movement with globe
+function updateAnimals() {
+    const center = projection.invert([300, 300]);
+    pins.attr("transform", function(d) {
+        const position = projection(d.coordinates);
+       return `translate(${position[0]}, ${position[1]})`;
+    });
+
+pins.attr("display", function(d) {
+    const distance = d3.geoDistance(
+        d.coordinates,
+        center
+    );
+    if (distance < Math.PI / 2) {
+        return null;
+    } else {
+        return "none";
+    }
+});
+}
+updateAnimals(); 
