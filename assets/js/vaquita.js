@@ -239,8 +239,67 @@ function thirdStopGlow() {
 
 //scene 4
 function stayClose() {
-    chapter
+    chapter.textContent = "Stay Close";
+    text.textContent = 
+        "Mama told me to stay closeShe doesn't sound like she's playing anymore.";
+    darkness.style.opacity = "0.4";
+    document.querySelector(".sunlight").style.opacity = "0";
+    document.querySelector(".bubbles").style.opacity = "0.4";
+    button1.hidden = false;
+    button1.textContent = "Continue";
+    button1.onclick = thirdDecision;
+    button2.hidden = true;
+
+//choicese scene 4
 }
+function thirdDecision() {
+    chapter.textContent = "One Last Choise";
+    text.textContent =
+        "An abandoned fishing net has been spotted nearby. Reporting it and waiting for a recovery team will interrupt your fishing trip.";
+    button1.textContent = "Continue your journey";
+    button1.onclick = ignoreNet;
+    button2.hidden = false;
+    button2.textContent = "Report the abandoned net";
+    button2.onclick = reportNet;
+}
+
+function ignoreNet() {
+    button1.hidden = true;
+    button2.hidden = true;
+    net.style.left = "13%";
+    net.style.width = "34%";
+    net.style.height = "55%";
+    net.classList.add("lower");
+    losses = losses + 1;
+    setTimeout(catchMother, 2000);
+}
+
+function catchMother() {
+    mother.style.opacity = "0";
+    setTimeout(raiseThirdNet, 2000);
+}
+
+function raiseThirdNet() {
+    net.classList.remove("lower");
+    setTimeout(reportNet, 2000);
+}
+
+function reportNet() {
+    boat.style.left = "110%";
+    chapter.textContent = "Stay Close";
+    text.textContent = "Mama?";
+    button1.hidden = false;
+    button1.textContent = "Send a Click";
+    button1.onclick = fourthClick;
+    button2.hidden = true;
+}
+
+function fourthClick() {
+    baby.classList.add("glow");
+    button1.hidden = true;
+    setTimeout(fourthAnswer, 1000);
+}
+
 
 
 //scene 5
