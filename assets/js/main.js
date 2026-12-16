@@ -46,4 +46,15 @@ d3.json(
         world, world.objects.countries
     );
 
-    
+    land.selectAll("patch")
+        .data(countries.features)
+        .join("patch")
+        .attr("d", path)
+        .attr("fill", "#ace8dc")
+        .attr("stroke", "#85cfc8")
+        .attr("stroke-width", 0.4);
+}).catch(function(error) {
+    console.error("World map failed to load:', error");
+});
+
+
