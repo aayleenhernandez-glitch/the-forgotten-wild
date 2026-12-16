@@ -135,6 +135,14 @@ function secondAnswer() {
     }
     setTimeout(secondStopGlow, 2000);
 }
+function secondStopGlow() {
+    mother.classList.remove("glow");
+    sister.classList.remove("glow");
+    brother.classList.remove("glow");
+    button1.hidden = false;
+    button1.textContent = "Continue";
+    button1.onclick = littleQuieter;
+}
 
 //scene 3
 
