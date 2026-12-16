@@ -186,6 +186,43 @@ function raiseSecondNet () {
     net.classList.remove("lower");
     setTimeout(saferEquipment, 2000);
 }
+
+function saferEquipment() {
+    boat.style.left = "110%";
+    chapter.textContent = "A Little Quieter";
+    text.textContent = 
+        "Maybe if i call a little louder, they'll hear me.";
+        button1.hidden = false;
+        button1.textContent = "Send a Click";
+        button1.onclick = thirdClick;
+        button2.hidden = true;
+}
+
+function thirdClick() {
+    baby.classList.add("glow");
+    button1.hidden = true;
+    setTimeout(thirdAnswer, 1000);
+}
+
+function thirdAnswer() {
+    baby.classList.remove("glow");
+    mother.classList.add("glow");
+    if (sister.style.opacity !="0") {
+        sister.classList.add("glow");
+    }
+    if (losses == 2) {
+        text.textContent = 
+            "Mama? Are they still playing?";
+    } else if (losses == 1) {
+        text.textContent =
+        "Wait... I thought there were more of us.";
+    } else {
+        text.textContent = 
+        "There you are! I knew i would find everyone.";
+    }
+    setTimeout(thirdStopGlow, 2000);
+}
+
 //scene 4
 
 
