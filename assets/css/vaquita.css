@@ -137,3 +137,33 @@ body {
   rotate: 40deg;
   animation-delay: -4s;
 }
+
+/*small grass deco*/
+.grass {
+  width: 160px;
+  height: 100px;
+  bottom: 5%;
+}
+
+.grass span {
+  width: 15px;
+  background: linear-gradient(
+    #b2ebcf,
+    #28aba5,
+    #07556a
+  );
+}
+
+.grass1 {
+  left: 20%;
+}
+
+.grass2 {
+  right: 23%;
+  height: 130px;
+}
+
+.grass3 {
+  left: 35%;
+  height: 70px;
+}
