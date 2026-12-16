@@ -57,4 +57,21 @@ land.selectAll("path")
     console.error("World map failed to load:", error);
 });
 
+// draggable
+function updateGlobe() {
+    land.selectAll("path")
+        .attr("d", path);
+}
+
+svg.call(
+        d3.drag()
+            .on("drag", function(event) {
+                const rotation = projection.rotate();
+                projection.rotate([
+                    rotation[0] + event.dx * 0.4, 
+                    Math.max(-90, Math.min(90, rotation [1] - event.dy * 0.4))
+                ]);
+                updateGlobe();
+        })
+);
 
