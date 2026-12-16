@@ -178,7 +178,14 @@ function useGillnets() {
     losses = losses + 1;
     setTimeout(catchBrother, 2000);
 }
-
+function catchBrother() {
+    brother.style.opacity = "0";
+    setTimeout(raiseSecondNet, 2000);
+}
+function raiseSecondNet () {
+    net.classList.remove("lower");
+    setTimeout(saferEquipment, 2000);
+}
 //scene 4
 
 
