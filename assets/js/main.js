@@ -37,3 +37,13 @@ svg.append("circle")
     .attr("r", radius)
     .attr("fill", "url(#oceanGradient)");
 
+// continents
+const land = svg.append("g");
+d3.json(
+    "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json"
+).then(function(world) {
+    const countries = topojson.feature(
+        world, world.objects.countries
+    );
+
+    

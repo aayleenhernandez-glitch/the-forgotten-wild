@@ -36,19 +36,19 @@ body {
   line-height: 1;
 }
 
-.tittle-top {
+.title-top {
   display: block;
   font-size: clamp(32px, 7vw, 110px);
   color: #07354a;
   letter-spacing: -2px;
 }
 
-.tittle-bottom {
+.title-bottom {
   display: block;
   font-size: clamp(75px, 15vw, 220px);
   letter-spacing: -3px;
   background: linear-gradient( to bottom, #062d42 15%, #005565 60%, #13a5a5 100%);
-  baackground-clip: text;
+  background-clip: text;
   -webkit-background-clip: text;
   color: transparent;
 }
@@ -183,7 +183,7 @@ body {
   filter: drop-shadow(0 -8px 15px #ffffff90);
 }
 
-.cloud.middle {
+.cloud-middle {
   --cloud: #bde7e8;
   filter: drop-shadow(0 -5px 12px #ffffff80);
 }
@@ -215,7 +215,7 @@ body {
 }
 
 .globe-heading p {
-  font-family: "Carmorant Garamond", serif;
+  font-family: "Cormorant Garamond", serif;
   font-size: clamp(18px, 2vw, 25px);
   letter-spacing: 3px;
   color: #fff9ef;
@@ -226,7 +226,7 @@ body {
   position: relative;
   width: min(75vw, 650px);
   aspect-ratio: 1/1;
-  margin 40px auto 0;
+  margin: 40px auto 0;
 }
 
 /* Globe animation */
