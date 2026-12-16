@@ -143,3 +143,21 @@ pins.attr("display", function(d) {
 });
 }
 updateAnimals(); 
+
+// clicking on pins
+pins.on("click", function(event, d) {
+    document.getElementById("animal-name")
+    .textContent = d.name;
+    document.getElementById("animal-location")
+    .textContent = d.location;
+    document.getElementById("animal-description")
+    .textContent = d.description;
+    const button = document.getElementById("help-button");
+    button.href = d.link;
+    button.hidden = false;
+    document.getElementById("animal-info")
+    .scrollIntoView({
+        behavior: "smooth",
+        block: "nearest"
+    });
+});
