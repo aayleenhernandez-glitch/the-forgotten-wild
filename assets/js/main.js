@@ -81,6 +81,7 @@ const animals = [
     {
         name: "Vaquita",
         image: "./assets/img/Vaquita icon.png",
+        status: "Critically Endangered",
         location: "Gulf of california, Mexico",
         coordinates: [-114.7, 31],
         description: "The vaquita is a small marine mammal found only in Mexico's northern Gulf of California. Illegal fishing nets trap vaquitas underwater, preventing them from reaching the surface to breathe. Protecting their habitat and supporting sustainable fishing practices can help prevent their extinction.",
@@ -89,6 +90,7 @@ const animals = [
     {
         name: "Black Rhino",
         image: "./assets/img/Blck rhino icon.png",
+        status: "Critically Endangered",
         location: "Namibia, Africa",
         coordinates: [14, -20],
         description: "Black rhinos are threatened by illegal poaching for their horns and the destruction of their natural habitats. Human demand for wildlife products continues to endanger their survival. Supporting wildlife conservation and anti-poaching programs can help protect them.",
@@ -97,6 +99,7 @@ const animals = [
     {
         name: "Sumatran Tiger",
         image: "./assets/img/Sumatran tiger icon.png",
+        status: "Critically Endangered",
         location: "Sumatra, Indonesia",
         coordinates: [101, -1],
         description: "The Sumatran tiger lives in the forests of Indonesia. Deforestation, agricultural expansion and illegal hunting have reduced its natural habitat. Supporting responsible agricultural practices and forest conservation can help protect the remaining population.",
@@ -153,6 +156,8 @@ pins.on("click", function(event, d) {
     .textContent = d.name;
     document.getElementById("animal-location")
     .textContent = d.location;
+    document.getElementById("animal-status")
+    .textContent = "Critically Endangered";
     document.getElementById("animal-description")
     .textContent = d.description;
     const button = document.getElementById("help-button");
@@ -164,3 +169,13 @@ pins.on("click", function(event, d) {
         block: "nearest"
     });
 });
+
+// animal icons
+pins.append("image")
+    .attr("href", d => d.image)
+    .attr("x", -24)
+    .attr("y", -76)
+    .attr("width", 48)
+    .attr("height", 48)
+    .attr("preserveAspectRatio", "xMidYMid meet")
+    .attr("pointer-events", "none");
