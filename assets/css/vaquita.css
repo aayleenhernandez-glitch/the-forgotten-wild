@@ -249,3 +249,52 @@ body {
     opacity: 0;
   }
 }
+
+/* school of fishes */
+.fish-school {
+  position: absolute;
+  width: 18%;
+  height: auto;
+  z-index: 3;
+  pointer-events: none;
+  transition: opacity 3s ease;
+}
+
+/*gold fish img*/
+.school1 {
+  top: 25%;
+  left: 8%;
+  animation: swimRight 15s ease-in-out infinite alternate;
+}
+
+/*turquoise fish img*/
+.school2 {
+  top: 55%;
+  right: 8%;
+  transform: scaleX(-1);
+  animation: swimLeft 18s ease-in-out infinite alternate;
+}
+
+@keyframes swimRight {
+  0% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(50px, -15px);
+  }
+  100% {
+    transform: translate(100px, 5px);
+  }
+}
+
+@keyframes swimLeft {
+  0% {
+    transform: translate(0, 0) scaleX(-1);
+  }
+  50% {
+    transform: translate(-50, 15px) scaleX(-1);
+  }
+  100% {
+    transform: translate(-100px, -5px) scaleX(-1);
+  }
+}
