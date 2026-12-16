@@ -40,3 +40,28 @@ function sendClick() {
     button1.hidden = true;
     setTimeout(familyAnswers, 1000);
 }
+
+
+function familyAnswers() {
+    baby.classList.remove("glow");
+    mother.style.opacity = "1";
+    sister.style.opacity = "1";
+    brother.style.opacity = "1";
+    mother.classList.add("glow");
+    sister.classList.add("glow");
+    brother.classList.add("glow");
+    text.textContent = "There you are!";
+    setTimeout(stopGlow, 2000);
+}
+
+// stop glowing
+function stopGlow() {
+    mother.classList.remove("glow");
+    sister.classList.remove("glow");
+    brother.classList.remove("glow");
+
+    button1.hidden = false;
+    button1.textContent = "Continue";
+    button1.onclick = somethingNew;
+}
+
