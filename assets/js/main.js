@@ -14,3 +14,4 @@ const projection = d3.geo0rthographic()
     .clipAngle(90);
 
 // shapes
+const path = d3.geoPath(projection);
