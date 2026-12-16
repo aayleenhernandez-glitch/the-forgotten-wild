@@ -24,5 +24,42 @@ body {
 }
 
 /*plants*/
+.seabed {
+  position: absolute;
+  bottom: -15%;
+  width: 130%;
+  border-radius: 50% 50% 0 0;
+}
 
+.back {
+  height: 35%;
+  left: -35%;
+  background: linear-gradient(
+    #126e80,
+    #06465d
+  );
+  transform: rotate(5deg);
+  z-index: 1;
+}
+
+.middle {
+  height: 32%;
+  right: -35%;
+  background: linear-gradient(
+    #07546c,
+    #05334b
+  );
+  transform: rotate(-7deg);
+  z-index: 2;
+}
+
+.front {
+  height: 25%;
+  left: -15%;
+  background: linear-gradient(
+    #063c53,
+    #031e35
+  );
+  z-index: 3;
+}
 
