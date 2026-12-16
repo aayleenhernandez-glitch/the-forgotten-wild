@@ -121,7 +121,20 @@ function secondClick() {
 }
 
 //family
-
+function secondAnswer() {
+    baby.classList.remove("glow");
+    mother.classList.add("glow");
+    brother.classList.add("glow");
+    if (losses == 1) {
+        text.textContent =
+            "That's strange. My sister usually answers first. She must have found a really good hiding spot.";
+    } else {
+        sister.classList.add("glow");
+        text.textContent =
+            "There you are! My sister always answers first.";
+    }
+    setTimeout(secondStopGlow, 2000);
+}
 
 //scene 3
 
