@@ -65,3 +65,22 @@ function stopGlow() {
     button1.onclick = somethingNew;
 }
 
+//continue to scene 2, the boat
+function somethingNew() {
+    chapter.textContent = "Something New";
+    text.textContent =
+        "There's a new sound today. It's louder than us. I wonder if it wants to play, too.";
+    boat.style.left = "55%";
+    button1.textContent = "Continue";
+    button1.onclick = firstDecision;
+}
+
+
+
+//scene 3
+
+
+//scene 4
+
+
+//scene 5
