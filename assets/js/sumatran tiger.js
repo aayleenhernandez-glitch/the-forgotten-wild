@@ -167,14 +167,72 @@ function buildCrossing() {
     );
 }
 
-
-
 //scene 4
+function thirdDecision() {
+    dialogue(
+        "Room to Grow",
+        "You own a palm oil company. Expanding into the remaining rainforest could increase production. Using already cleared land would require additional planning and investment.",
+        "Clear the Remaining Forest",
+        expandPlantation
+    );
+    secondChoice(
+        "Use Already Cleared Land",
+        preserveForest
+    );
+}
+function expandPlantation() {
+    loseHabitat();
+    canopy.style.opacity = 0;
+    grove.style.opacity = 0;
+    tree.style.opacity = 0;
+    stump.hidden = false;
+    mother.classList.add("gone");
+    dialogue(
+        "Another Home",
+        "Mama told me to wait while she looked for somewhere safe for us to sleep. She promised she would come back before it got dark.",
+        "Wait for Mama",
+        waitForMama
+    );
+}
 
+function waitForMama() {
+    dialogue(
+        "It's Getting Late",
+        "I stayed exactly where Mama left me. I didn't wander. I didn't make a sound. I was really good today.",
+        "Keep Waiting",
+        ending
+    );
+}
+
+function preserveForest() {
+    dialogue(
+        "Somewhere Safe",
+        "Mama found a quiet place beneath the leaves. She curled her tail around me and told me it was safe to close my eyes.",
+        "Rest Beside Mama",
+        ending
+    );
+}
 //scene 5
+function ending() {
+    if (losses === 0) {
+        happyEnding();
+    }
+    else if (losses === 1) {
+        missingEnding();
+    }
+    else if (losses === 2) {
+        lonelyEnding();
+    }
+    else {
+        sadEnding();
+    }
+}
 
-
-
+//happy ending
+// missing 1
+//lonely
+//sad ending
+// final screen
 
 //restart
 function restart() {
