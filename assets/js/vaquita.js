@@ -387,7 +387,7 @@ function happyEnding() {
 
 // missing 1
 function missingEnding() {
-    chapter.textContent = "Someon is Missing";
+    chapter.textContent = "Someone is Missing";
     text.textContent =
         "One... two... three... Wait... aren't we missing someone? We should wait for them.";
     darkness.style.opacity = "0.3";
@@ -406,3 +406,29 @@ function lonelyEnding() {
     button1.textContent = "Send Another Click";
     button1.onclick = lonelyClick;
 }
+
+function lonelyClick() {
+    baby.classList.add("glow");
+    if (mother.style.opacity !="0") {
+        mother.classList.add("glow");
+    }
+    if (sister.style.opacity != "0") {
+        sister.classList.add("glow");
+    }
+    if (brother.style.opacity != "0") {
+        brother.classList.add("glow");
+    }
+}
+
+function lonelyStop() {
+    mother.classList.remove("glow");
+    sister.classList.remove("glow");
+    brother.classList.remove("glow");
+    baby.classList.remove("glow");
+    text.textContent = "...";
+    button1.hidden = false;
+    button1.textContent = "Continue";
+    button1.onclick = finalScreen;
+}
+
+
