@@ -498,23 +498,22 @@ function restart() {
 function howtoHelp() {
     chapter.textContent = "How You Can Help";
      text.innerHTML = `
-        Protecting the vaquita starts with removing dangerous
-        fishing nets, enforcing fishing restrictions, and
-        supporting safer fishing practices.
-
-        You can help by choosing sustainably sourced seafood,
-        spreading awareness, and supporting organizations
-        dedicated to protecting vaquitas and their habitat.
-
-        <br><br>
-
-        Your choices can help keep their voices from disappearing.
+        Protecting Sumatran tigers starts with preserving
+        their forests and preventing poaching. You can help
+        by choosing products made with sustainable palm oil,
+        purchasing certified wood and paper, and supporting
+        conservation organizations that protect tigers
+        and restore their habitats.
 
         <br><br>
 
-        <a href="https://seashepherd.org/vaquita/"
+        Your choices can help protect the place they call home.
+
+        <br><br>
+
+        <a href="https://www.internationaltigerproject.org/donate/"
            target="_blank" rel="noopener">
-           Help Save the Vaquita →
+           Help Save Sumatran Tigers →
         </a>
     `;
     button1.textContent = "Play Again";
