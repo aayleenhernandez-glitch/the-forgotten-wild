@@ -270,6 +270,25 @@ function sadEnding() {
         lastWords
     );
 }
+function lastWords() {
+    baby.classList.add("glow");
+    dialogue(
+        "I'm Still Little",
+        "I haven't grown up yet.",
+        "Continue",
+        nowhereToGo
+    );
+}
+function nowhereToGo() {
+    baby.classList.remove("glow");
+    darkness.style.opacity = 0.85;
+    dialogue(
+        "Mama?",
+        "Where am I supposed to go?",
+        "Continue",
+        finalScreen
+    );
+}
 // final screen
 function finalScreen() {
     mother.classList.remove("glow");
