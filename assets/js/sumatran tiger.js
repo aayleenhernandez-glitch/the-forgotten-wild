@@ -229,9 +229,47 @@ function ending() {
 }
 
 //happy ending
+function happyEnding() {
+    mother.classList.add("glow");
+    sister.classList.add("glow");
+    baby.classList.add("glow");
+    dialogue(
+        "Home",
+        "Tomorrow, my sister and I will race again. Mama will be waiting underneath our favorite tree. Maybe one day I'll be big enough to find my own home. But for now, I like this one.",
+        "Continue",
+        finalScreen
+    );
+}
+
 // missing 1
+function missingEnding() {
+    dialogue(
+        "Something Has Changed",
+        "The forest feels different now. I still remember how everything looked yesterday. I wonder how many things can change before a place stops feeling like home.",
+        "Continue",
+        finalScreen
+    );
+}
+
 //lonely
+function lonelyEnding() {
+    dialogue(
+        "A Smaller World",
+        "Mama always said the forest was bigger than I could imagine. I used to believe her. Now every path seems to end before I'm ready to stop walking.",
+        "Continue",
+        finalScreen
+    );
+}
+
 //sad ending
+function sadEnding() {
+    dialogue(
+        "Where Is Home?",
+        "Mama said that when I grew up, I would have to find a home of my own.",
+        "Continue",
+        lastWords
+    );
+}
 // final screen
 
 //restart
