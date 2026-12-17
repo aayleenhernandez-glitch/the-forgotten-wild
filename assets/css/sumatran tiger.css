@@ -110,63 +110,94 @@ body {
 }
 
 /*need more grass*/
-.frass span:nth-child(1) {
+.grass span:nth-child(1) {
   height: 65%;
   rotate: -35deg;
 }
 
-.seaweed span:nth-child(2) {
+.grass span:nth-child(2) {
   height: 95%;
   rotate: -15deg;
   animation-delay: -2s;
 }
 
-.seaweed span:nth-child(3) {
+.grass span:nth-child(3) {
   height: 80%;
   rotate: 5deg; 
   animation-delay: -3s;
 }
 
-.seaweed span:nth-child(4) {
+.grass span:nth-child(4) {
   height: 100%;
   rotate: 22deg;
   animation-delay: -1s;
 }
 
-.seaweed span:nth-child(5) {
+.grass span:nth-child(5) {
   height: 60%;
   rotate: 40deg;
   animation-delay: -4s;
 }
 
-/*small grass deco*/
-.grass {
-  width: 160px;
-  height: 100px;
-  bottom: 5%;
+/*sun*/
+.sunlight {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+        ellipse at 50% 0%,
+        #fffde4 0%,
+        #fff5ba80 25%,
+        transparent 65%
+    );
+    pointer-events: none;
+    z-index: 4;
+    transition: opacity 3s ease;
 }
 
-.grass span {
-  width: 15px;
-  background: linear-gradient(
-    #b2ebcf,
-    #28aba5,
-    #07556a
-  );
+.ray {
+    position: absolute;
+    top: -20%;
+    width: 15%;
+    height: 100%;
+    background: linear-gradient(
+        to bottom,
+        #fffde580,
+        transparent
+    );
+    transform: rotate(20deg);
+    filter: blur(15px);
+    animation: sunlightMove 7s ease-in-out infinite alternate;
+}
+.ray1 {
+  left: 15%;
 }
 
-.grass1 {
-  left: 20%;
-}
-
-.grass2 {
-  right: 23%;
-  height: 130px;
-}
-
-.grass3 {
+.ray2 {
   left: 35%;
-  height: 70px;
+  width: 20%;
+  animation-delay: -3s;
+}
+
+.ray3 {
+  left: 55%;
+  width: 10%;
+  animation-delay: -5s;
+}
+
+.ray4 {
+    left: 75%;
+    animation-delay: -2s;
+}
+
+@keyframes sunlightMove {
+    from {
+        opacity: 0.3;
+        transform: rotate(18def);
+    }
+    to {
+        opacity: 0.8;
+        transform: rotate(23deg);
+    }
 }
 
 /*fireflies*/
@@ -262,43 +293,55 @@ body {
   transition: opacity 3s ease;
 }
 
-/*gold fish img*/
-.school1 {
-  top: 25%;
-  left: 8%;
-  animation: swimRight 15s ease-in-out infinite alternate;
+/*trees img*/
+.trees {
+  position:absolute;
+  inset: 0;
+  z-index: 2;
+  transition: opacity 3s ease;
 }
 
-/*turquoise fish img*/
-.school2 {
-  top: 55%;
-  right: 8%;
-  transform: scaleX(-1);
-  animation: swimLeft 18s ease-in-out infinite alternate;
+.trees img {
+    position: absolute;
+    height: auto;
+    filter: brightness(0.85) saturate(0.8);
+    transition: opacity 3s ease;
 }
 
-@keyframes swimRight {
-  0% {
-    transform: translate(0, 0);
-  }
-  50% {
-    transform: translate(50px, -15px);
-  }
-  100% {
-    transform: translate(100px, 5px);
-  }
+.tree1 {
+    width: 35%;
+    left: -8%;
+    bottom: 42%;
+}
+.tree2 {
+    width: 25%;
+    left: 20%;
+    bottom: 45%;
+}
+.tree3 {
+    width: 38%;
+    right: -10%;
+    bottom: 40%;
 }
 
-@keyframes swimLeft {
-  0% {
-    transform: translate(0, 0) scaleX(-1);
-  }
-  50% {
-    transform: translate(-50, 15px) scaleX(-1);
-  }
-  100% {
-    transform: translate(-100px, -5px) scaleX(-1);
-  }
+.main-tree {
+    position: absolute;
+    width: 38%;
+    height: auto;
+    left: -5%;
+    bottom: 36%;
+    z-index: 4;
+    transition: opacity 3s ease;
+}
+
+.grove {
+    position: absolute;
+    width: 35%;
+    height: auto;
+    right: -6%;
+    bottom: 36%;
+    z-index: 4;
+    transform: opacity 3s ease;
 }
 
 /*tiger family*/
