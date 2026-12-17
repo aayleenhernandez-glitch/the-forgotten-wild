@@ -474,4 +474,35 @@ function goHome() {
     setTimeout(finalScreen, 5000);
 }
 
+//final screen
+function finalScreen() {
+    chapter.textCotent =
+        "For you, it was a choice. For them, it was their family.";
+    text.textContent = 
+        "The vaquita is a critically endangered marine mammal found only in Mexico's northern Gulf of California. Entanglement in fishing nets threatens its survival. When the last vaquita calls, who will answer them?";
+    darkness.style.opacity = "1";
+    button1.hidden = false;
+    button1.textContent = "Play Again";
+    button1.onclick = ReadableStreamDefaultReader;
+    button2.hidden = false;
+    button2.textContent = "How to Help";
+    button2.onclick = howtoHelp;
+}
+
+//restart
+function restart() {
+    location.reload();
+}
+
+//how to help
+function howtoHelp() {
+    chapter.textContent = "How You Can Help";
+    text.textContent =
+        "Support vaquita conservation efforts, learn about sustainable fishing practices, spread awareness, and support organizations working to remove abandoned fishing nets from the Gulf of California.";
+    button1.textContent = "Play Again";
+    button1.onclick = restart;
+    button2.textContent = "Go Back";
+    button2.onclick = finalScreen;
+}
+
 
