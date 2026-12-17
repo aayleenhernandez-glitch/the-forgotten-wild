@@ -192,7 +192,7 @@ body {
 @keyframes sunlightMove {
     from {
         opacity: 0.3;
-        transform: rotate(18def);
+        transform: rotate(18deg);
     }
     to {
         opacity: 0.8;
@@ -206,7 +206,7 @@ body {
   inset: 0;
   pointer-events: none;
   transition: opacity 3s ease;
-  z-index: 3;
+  z-index: 5;
 }
 
 .fireflies span {
@@ -283,16 +283,6 @@ body {
   }
 }
 
-/* school of fishes */
-.fish-school {
-  position: absolute;
-  width: 18%;
-  height: auto;
-  z-index: 3;
-  pointer-events: none;
-  transition: opacity 3s ease;
-}
-
 /*trees img*/
 .trees {
   position:absolute;
@@ -319,6 +309,11 @@ body {
     bottom: 45%;
 }
 .tree3 {
+    width: 28%;
+    right: 20%;
+    bottom: 43%;
+}
+.tree4 {
     width: 38%;
     right: -10%;
     bottom: 40%;
@@ -341,7 +336,7 @@ body {
     right: -6%;
     bottom: 36%;
     z-index: 4;
-    transform: opacity 3s ease;
+    transition: opacity 3s ease;
 }
 
 /*tiger family*/
@@ -362,24 +357,28 @@ body {
 
 .t1 {
   width: 35%;
-  top: 52%;
-  left: 37%;
+  left: 52%;
+  bottom: 37%;
 }
 
 .t2 {
   width: 23%;
-  top: 32%;
-  left: 42%;
-  animation-delay: -2s;
+  left: 32%;
+  bottom: 42%;
 }
 
 .t3 {
   width: 19%;
   left: 17%;
   bottom: 35%;
-  animation-delay: -1s;
 }
 
+.tiger-family .t2 {
+    animation-delay: -2s;
+}
+.tiger-family .t3 {
+    animation-delay: -1s;
+}
 /* breathing*/
 @keyframes breathing {
   0%, 100% {
@@ -449,7 +448,7 @@ body {
 #choices button:hover,
 #choices a:hover {
   background-color: #438052;
-  transform: translateY(-3x);
+  transform: translateY(-3px);
 }
 
 .return {
@@ -491,7 +490,7 @@ body {
     left: 0;
     width: 100%;
     height: 30%;
-    background-color: radial-gradient(
+    background: radial-gradient(
         #b77a41 15%,
         #efbf79 18%,
         #efbf79 35%,
@@ -539,6 +538,7 @@ body {
         transparent 25px,
         transparent 45px
     );
+}
 
 /*crossing*/
 .crossing {
