@@ -595,3 +595,15 @@ body {
 .seaweed {
     transition: opacity 3s ease;
 }
+
+/* conservation link */
+
+#story-text a {
+    color: #08747a;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+#story-text a:hover {
+    color: #bd9859;
+}

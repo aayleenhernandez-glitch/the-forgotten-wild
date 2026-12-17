@@ -497,8 +497,26 @@ function restart() {
 //how to help
 function howtoHelp() {
     chapter.textContent = "How You Can Help";
-    text.textContent =
-        "Support vaquita conservation efforts, learn about sustainable fishing practices, spread awareness, and support organizations working to remove abandoned fishing nets from the Gulf of California.";
+     text.innerHTML = `
+        Protecting the vaquita starts with removing dangerous
+        fishing nets, enforcing fishing restrictions, and
+        supporting safer fishing practices.
+
+        You can help by choosing sustainably sourced seafood,
+        spreading awareness, and supporting organizations
+        dedicated to protecting vaquitas and their habitat.
+
+        <br><br>
+
+        Your choices can help keep their voices from disappearing.
+
+        <br><br>
+
+        <a href="https://seashepherd.org/vaquita/"
+           target="_blank" rel="noopener">
+           Help Save the Vaquita →
+        </a>
+    `;
     button1.textContent = "Play Again";
     button1.onclick = restart;
     button2.textContent = "Go Back";
