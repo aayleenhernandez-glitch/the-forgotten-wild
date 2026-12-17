@@ -271,6 +271,21 @@ function sadEnding() {
     );
 }
 // final screen
+function finalScreen() {
+    mother.classList.remove("glow");
+    sister.classList.remove("glow");
+    baby.classList.remove("glow");
+    dialogue(
+        "For You, It Was Land. For Them, It Was Home.",
+        "Sumatran tigers are critically endangered. Deforestation, agricultural expansion, and habitat fragmentation threaten their survival. Every forest we clear changes the lives of the animals that depend on it. When we take away their home, where do we expect them to go?",
+        "Play Again",
+        restart
+    );
+    secondChoice(
+        "How to Help",
+        howtoHelp
+    );
+}
 
 //restart
 function restart() {
