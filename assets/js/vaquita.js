@@ -333,7 +333,7 @@ function fourthStopGlow() {
         button1.onclick = lastClick;
     } else {
         button1.textContent = "Continue";
-        button1,onclick = ending;
+        button1.onclick = ending;
     }
 }
 
@@ -360,8 +360,6 @@ function ending() {
     } else if (losses == 1) {
         missingEnding();
     } else if (losses == 2) {
-        missingEnding();
-    } else if (losses == 3) {
         lonelyEnding();
     } else {
         sadEnding();
@@ -418,6 +416,8 @@ function lonelyClick() {
     if (brother.style.opacity != "0") {
         brother.classList.add("glow");
     }
+    button1.hidden = true;
+    setTimeout(lonelyStop, 2000);
 }
 
 function lonelyStop() {
@@ -476,14 +476,14 @@ function goHome() {
 
 //final screen
 function finalScreen() {
-    chapter.textCotent =
+    chapter.textContent =
         "For you, it was a choice. For them, it was their family.";
     text.textContent = 
         "The vaquita is a critically endangered marine mammal found only in Mexico's northern Gulf of California. Entanglement in fishing nets threatens its survival. When the last vaquita calls, who will answer them?";
     darkness.style.opacity = "1";
     button1.hidden = false;
     button1.textContent = "Play Again";
-    button1.onclick = ReadableStreamDefaultReader;
+    button1.onclick = restart;
     button2.hidden = false;
     button2.textContent = "How to Help";
     button2.onclick = howtoHelp;
