@@ -9,50 +9,111 @@ const button2 = document.getElementById("button2");
 // the family
 const mother = document.getElementById("mother");
 const sister = document.getElementById("sister");
-const brother = document.getElementById("brother");
-const baby = document.getElementById("baby");
+const main cub = document.getElementById("main cub");
 
-// encironments consequences
-const boat = document.getElementById("boat");
-const net = document.getElementById("net");
+// encironments forest
+const forest = document.getElementById("forest");
+const tree = document.getElementById("tree");
+const grove = document.getElementById("grove");
+const canopy = document.getElementById("canopy");
+const fireflies = document.getElementById("fireflies");
+const sunlight = document.getElementById("sunlight");
+
+//the consequences
+const stump = document.getElementById("stump");
+const road = document.getElementById("road");
+const crossing = document.getElementById("crossing");
 const darkness = document.getElementById("darkness");
+
+const help = document.getElementById("help");
 
 let losses = 0;
 
-// hide and seek
-function hideAndSeek() {
-
-    chapter.textContent = "Ready or Not";
-
-    text.textContent =
-        "My sister hides first. Then my brother. Mama always finds the best hiding spots. One... two... three...";
-
-    mother.style.opacity = "0";
-    sister.style.opacity = "0";
-    brother.style.opacity = "0";
-
-    button1.textContent = "Send a Click";
-    button1.onclick = sendClick;
-
-}
-function sendClick() {
-    baby.classList.add("glow");
-    button1.hidden = true;
-    setTimeout(familyAnswers, 1000);
+function dialogue(title, message, label, action) {
+    chapter.textContent = title;
+    text.textContent = message;
+    button1.textContent = label;
+    button1.onclick = action;
+    button2.hidden = true;
+    help.hidden = true;
 }
 
+function secondChoice(label, action) {
+    button2.hidden = false;
+    button2.textContent = label;
+    button2.onclick = action;
+}
 
-function familyAnswers() {
-    baby.classList.remove("glow");
-    mother.style.opacity = "1";
-    sister.style.opacity = "1";
-    brother.style.opacity = "1";
-    mother.classList.add("glow");
+//disappering environment
+function loseHabitat() {
+    losses++;
+    darkness.style.opacity = losses * 0.20;
+    if(losses === 1) {
+        fireflies.style.opacity = 0;
+    }
+    if (losses === 3) {
+        forest.classList.add("bare");
+    }
+}
+
+// scene 1 explore
+function explore() {
     sister.classList.add("glow");
-    brother.classList.add("glow");
-    text.textContent = "There you are!";
-    setTimeout(stopGlow, 2000);
+    dialogue(
+        "Our Favorite Tree",
+        "My sister and I race to the biggest tree every morning. She always wins, but Mama says one day my little paws will grow big enough to catch her.",
+        "Race to the Tree",
+        firstDecision
+    );
 }
+
+// first
+function firstDecision() {
+    sister.classList.remove("glow");
+    dialogue(
+        "A Growing Demand",
+        "You manage a logging company. Cutting down this section of rainforest would provide more timber and increase profits. However, a family of Sumatran tigers lives here.",
+        "Cut Down the Trees",
+        cutTrees
+    );
+    secondChoice(
+        "Protect the Forest",
+        protectTrees
+    );
+}
+
+//cutting trees
+function cutTrees() {
+    loseHabitat();
+    tree.style.opacity = "0";
+    canopy.style.opacity = "0.3";
+   stump.hidden = false;
+   dialogue(
+        "Where Did It Go?",
+        "My sister stopped running today. We reached the place where our tree was supposed to be. I checked everywhere. Can trees move while we're sleeping?",
+        "Follow Mama",
+        forestJourney
+   );
+}
+
+//protect trees
+function protectTrees() {
+    dialogue(
+        "Almost Fast Enough",
+        "I almost beat my sister today! We rested underneath our favorite tree until Mama called us. Tomorrow, I'm going to win.",
+        "Follow Mama",
+        forestJourney
+    );
+}
+
+//Scene 2
+
+//scene 3
+
+
+//scene 4
+
+//scene 5
 
 // stop glowing
 function stopGlow() {
