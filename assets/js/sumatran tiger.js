@@ -136,6 +136,37 @@ function secondDecision() {
 }
 
 //scene 3
+function buildRoad() {
+    loseHabitat();
+    road.hidden = false;
+    sister.classList.add("far");
+    dialogue(
+        "The Other Side",
+        "There's a strange gray path cutting through our forest. My sister is standing on the other side. I want to run to her, but Mama won't let me.",
+        "Call for Her",
+        separated
+    );
+}
+function separated() {
+    sister.classList.add("gone");
+    dialogue(
+        "Wait for Me",
+        "I called for my sister until my throat hurt. The loud things kept passing between us. When they finally stopped, I couldn't see her anymore.",
+        "Continue",
+        thirdDecision
+    );
+}
+function buildCrossing() {
+    road.hidden = false;
+    crossing.hidden = false;
+    dialogue(
+        "A Path Between Us",
+        "Mama found a little green path above the strange road. My sister waited for me on the other side. For once, she let me finish first.",
+        "Continue",
+        thirdDecision
+    );
+}
+
 
 
 //scene 4
@@ -144,128 +175,6 @@ function secondDecision() {
 
 
 
-// happy ending
-function happyEnding() {
-    chapter.textContent = "Can we play again?";
-    text.textContent =
-        "There you are! I knew I could find everyone. Mama, can we play again tomorrow?";
-    darkness.style.opacity = "0";
-    document.querySelector(".sunlight").style.opacity = "1";
-    document.querySelector(".bubbles").style.opacity = "1";
-    document.querySelector(".school1").style.opacity = "1";
-    mother.classList.add("glow");
-    sister.classList.add("glow");
-    brother.classList.add("glow");
-    baby.classList.add("glow");
-    button1.textContent = "Continue";
-    button1.onclick = finalScreen;
-}
-
-// missing 1
-function missingEnding() {
-    chapter.textContent = "Someone is Missing";
-    text.textContent =
-        "One... two... three... Wait... aren't we missing someone? We should wait for them.";
-    darkness.style.opacity = "0.3";
-    button1.textContent = "Continue";
-    button1.onclick = finalScreen;
-}
-
-//missing 2
-function lonelyEnding() {
-    chapter.textContent = "Keep Calling";
-    text.textContent =
-        "It's getting really dark. Maybe they can't hear us anymore. Maybe they'll come back if we keep calling.";
-    darkness.style.opacity = "0.6";
-    document.querySelector(".school2").style.opacity = "0";
-    document.querySelector(".bubbles").style.opacity = "0.2";
-    button1.textContent = "Send Another Click";
-    button1.onclick = lonelyClick;
-}
-
-function lonelyClick() {
-    baby.classList.add("glow");
-    if (mother.style.opacity !="0") {
-        mother.classList.add("glow");
-    }
-    if (sister.style.opacity != "0") {
-        sister.classList.add("glow");
-    }
-    if (brother.style.opacity != "0") {
-        brother.classList.add("glow");
-    }
-    button1.hidden = true;
-    setTimeout(lonelyStop, 2000);
-}
-
-function lonelyStop() {
-    mother.classList.remove("glow");
-    sister.classList.remove("glow");
-    brother.classList.remove("glow");
-    baby.classList.remove("glow");
-    text.textContent = "...";
-    button1.hidden = false;
-    button1.textContent = "Continue";
-    button1.onclick = finalScreen;
-}
-
-// lonely 
-function sadEnding() {
-    chapter.textContent = "Are You Still There?";
-    text.textContent =
-        "You win. I can't find you.";
-    darkness.style.opacity = "0.8";
-    document.querySelector(".school2").style.opacity = "0";
-    document.querySelector(".bubbles").style.opacity = "0";
-    document.querySelector(".sunlight").style.opacity = "0";
-    button1.textContent = "Call for Mama";
-    button1.onclick = callMama;
-}
-
-function callMama() {
-    baby.classList.add("glow");
-    button1.hidden = true;
-    setTimeout(nobodyAnswers, 2000);
-}
-
-function nobodyAnswers() {
-    baby.classList.remove("glow");
-    text.textContent =
-        "We can stop playing now.";
-    button1.hidden = false;
-    button1.textContent = "Call Again";
-    button1.onclick = callAgain;
-}
-
-function callAgain() {
-    baby.classList.add("glow");
-    text.textContent = "...";
-    button1.hidden = true;
-    setTimeout(goHome, 3000);
-}
-
-function goHome() {
-    baby.classList.remove("glow");
-    text.textContent = 
-        "I'm ready to go home.";
-    darkness.style.opacity = "1";
-    setTimeout(finalScreen, 5000);
-}
-
-//final screen
-function finalScreen() {
-    chapter.textContent =
-        "For you, it was a choice. For them, it was their family.";
-    text.textContent = 
-        "The vaquita is a critically endangered marine mammal found only in Mexico's northern Gulf of California. Entanglement in fishing nets threatens its survival. When the last vaquita calls, who will answer them?";
-    darkness.style.opacity = "1";
-    button1.hidden = false;
-    button1.textContent = "Play Again";
-    button1.onclick = restart;
-    button2.hidden = false;
-    button2.textContent = "How to Help";
-    button2.onclick = howtoHelp;
-}
 
 //restart
 function restart() {
