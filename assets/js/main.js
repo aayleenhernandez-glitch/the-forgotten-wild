@@ -88,15 +88,6 @@ const animals = [
         link: "./vaquita.html"
     },
     {
-        name: "Black Rhino",
-        image: "./assets/img/Blck rhino icon.png",
-        status: "Critically Endangered",
-        location: "Namibia, Africa",
-        coordinates: [14, -20],
-        description: "Black rhinos are threatened by illegal poaching for their horns and the destruction of their natural habitats. Human demand for wildlife products continues to endanger their survival. Supporting wildlife conservation and anti-poaching programs can help protect them.",
-        link: "./black rhino.html"
-    },
-    {
         name: "Sumatran Tiger",
         image: "./assets/img/Sumatran tiger icon.png",
         status: "Critically Endangered",
