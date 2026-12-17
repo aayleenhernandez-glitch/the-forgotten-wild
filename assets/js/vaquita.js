@@ -337,4 +337,72 @@ function fourthStopGlow() {
     }
 }
 
-//scene 5
+function lastClick() {
+    baby.classList.add("glow");
+    button1.hidden = true;
+    setTimeout(noAnswer, 2000);
+}
+
+function noAnswer() {
+    baby.classList.remove("glow");
+    text.textContent = "...";
+    button1.hidden = false;
+    button1.textContent = "Continue";
+    button1.onclick = ending;
+}
+
+//scene 5 ending
+function ending() {
+    button1.hidden = false;
+    button2.hidden = true;
+    if (losses == 0) {
+        happyEnding();
+    } else if (losses == 1) {
+        missingEnding();
+    } else if (losses == 2) {
+        missingEnding();
+    } else if (losses == 3) {
+        lonelyEnding();
+    } else {
+        sadEnding();
+    }
+}
+
+// happy ending
+function happyEnding() {
+    chapter.textContent = "Can we play again?";
+    text.textContent =
+        "There you are! I knew I could find everyone. Mama, can we play again tomorrow?";
+    darkness.style.opacity = "0";
+    document.querySelector(".sunlight").style.opacity = "1";
+    document.querySelector(".bubbles").style.opacity = "1";
+    document.querySelector(".school1").style.opacity = "1";
+    mother.classList.add("glow");
+    sister.classList.add("glow");
+    brother.classList.add("glow");
+    baby.classList.add("glow");
+    button1.textContent = "Continue";
+    button1.onclick = finalScreen;
+}
+
+// missing 1
+function missingEnding() {
+    chapter.textContent = "Someon is Missing";
+    text.textContent =
+        "One... two... three... Wait... aren't we missing someone? We should wait for them.";
+    darkness.style.opacity = "0.3";
+    button1.textContent = "Continue";
+    button1.onclick = finalScreen;
+}
+
+//missing 2
+function lonelyEnding() {
+    chapter.textContent = "Keep Calling";
+    text.textContent =
+        "It's getting really dark. Maybe they can't hear us anymore. Maybe they'll come back if we keep calling.";
+    darkness.style.opacity = "0.6";
+    document.querySelector(".school2").style.opacity = "0";
+    document.querySelector(".bubbles").style.opacity = "0.2";
+    button1.textContent = "Send Another Click";
+    button1.onclick = lonelyClick;
+}
