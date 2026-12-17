@@ -75,33 +75,36 @@
 </div>
 
 
-
-<div class="boat" id="boat">
-    <div class="boat-cabin"></div>
-    <div class="boat-bottom"></div>
-</div>
-
-    <img src="./assets/img/vaquita img assets/navy_net.png" id="net" alt="navy net">
-
-    <div class="darkness" id="darkness"></div>
+<!-- environment consequence-->
+<div class="stump" id="stump" hidden></div>
+<div class="road" id="road" hidden></div>
+<div class="crossing" id="crossing" hidden></div>
+<div class="darkness" id="darkness"></div>
 
 <!--storyline-->
 <div class="story-box">
-    <h2 id="chapter">Are You Still There?</h2>
+    <h2 id="chapter">Where Is Home?</h2>
     <p id="story-text" aria-live="polite">
-        Mama taught me how to play hide-and-seek.
-        She says that even when the water gets too
-        dark to see, we can always find each other.
-        All I have to do is listen.
+        Mama says one day I'll be big enough
+        to find my own home. But I already
+        know where mine is. Under the biggest
+        tree in the forest, right beside my sister.
     </p>
     <div id="choices">
-        <button id="button1" onclick="hideAndSeek()">
-            Let's Play
+        <button id="button1" onclick="explore()">
+            Explore the Forest
         </button>
         <button id="button2" hidden>
             Choice 2
         </button>
     </div>
+    <a id="help"
+        href="https://www.worldwildlife.org/species/tiger/sunda-tiger/"
+        target="_blank"
+        rel="noopener"
+        hidden>
+            Help Save Sumatran Tigers →
+    </a>
 </div>
 
 <a href="./index.html#explore" class="return">
