@@ -431,4 +431,47 @@ function lonelyStop() {
     button1.onclick = finalScreen;
 }
 
+// lonely 
+function sadEnding() {
+    chapter.textContent = "Are You Still There?";
+    text.textContent =
+        "You win. I can't find you.";
+    darkness.style.opacity = "0.8";
+    document.querySelector(".school2").style.opacity = "0";
+    document.querySelector(".bubbles").style.opacity = "0";
+    document.querySelector(".sunlight").style.opacity = "0";
+    button1.textContent = "Call for Mama";
+    button1.onclick = callMama;
+}
+
+function callMama() {
+    baby.classList.add("glow");
+    button1.hidden = true;
+    setTimeout(nobodyAnswers, 2000);
+}
+
+function nobodyAnswers() {
+    baby.classList.remove("glow");
+    text.textContent =
+        "We can stop playing now.";
+    button1.hidden = false;
+    button1.textContent = "Call Again";
+    button1.onclick = callAgain;
+}
+
+function callAgain() {
+    baby.classList.add("glow");
+    text.textContent = "...";
+    button1.hidden = true;
+    setTimeout(goHome, 3000);
+}
+
+function goHome() {
+    baby.classList.remove("glow");
+    text.textContent = 
+        "I'm ready to go home.";
+    darkness.style.opacity = "1";
+    setTimeout(finalScreen, 5000);
+}
+
 
